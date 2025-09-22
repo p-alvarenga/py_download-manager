@@ -1,0 +1,4 @@
+pyrightconfig.json
+venv/
+file_handling/__pycache__
+d_test
